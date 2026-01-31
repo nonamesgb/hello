@@ -1,1 +1,1 @@
-Hello! This project is made for educational purposes. Please proceed with caution.gi
+Hello! This project is made for educational purposes. Please proceed with caution.
